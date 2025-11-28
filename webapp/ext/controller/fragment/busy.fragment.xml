@@ -1,0 +1,9 @@
+<c:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:c="sap.ui.core"
+>
+        <BusyDialog id="busyFragment"
+            title="Processing"
+            text="Please wait"
+            close="onBusyDialogClosed" />
+</c:FragmentDefinition>
